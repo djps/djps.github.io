@@ -48,7 +48,7 @@ and
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;!--
-&lt;div id="chart-216534978" class="chart"&gt;&lt;/div&gt;
+&lt;div id="chart-457912368" class="chart"&gt;&lt;/div&gt;
 &lt;script&gt;
 async function fetchChartJSON() {
 console.debug('Hugo Blox fetching chart JSON...')
@@ -64,12 +64,12 @@ return;
 clearInterval( a );
 fetchChartJSON().then(chart =&gt; {
 console.debug('Plotting chart...')
-window.Plotly.newPlot('chart-216534978', chart.data, chart.layout, {responsive: true});
+window.Plotly.newPlot('chart-457912368', chart.data, chart.layout, {responsive: true});
 });
 }, 500 );
 })();
 &lt;/script&gt;
-&lt;div id="chart-617938542" class="chart"&gt;&lt;/div&gt;
+&lt;div id="chart-524761938" class="chart"&gt;&lt;/div&gt;
 &lt;script&gt;
 (function() {
 async function fetchChartJSON() {
@@ -85,13 +85,13 @@ return;
 clearInterval( a );
 fetchChartJSON().then(chart =&gt; {
 console.debug('Plotting chart...')
-window.Plotly.newPlot('chart-617938542', chart.data, chart.layout, {responsive: true});
+window.Plotly.newPlot('chart-524761938', chart.data, chart.layout, {responsive: true});
 });
 }, 500 );
 })();
 &lt;/script&gt;
 This should be from the static folder:
-&lt;div id="chart-893427651" class="chart"&gt;&lt;/div&gt;
+&lt;div id="chart-736592481" class="chart"&gt;&lt;/div&gt;
 &lt;script&gt;
 async function fetchChartJSON() {
 console.debug('Hugo Blox fetching chart JSON...')
@@ -107,7 +107,7 @@ return;
 clearInterval( a );
 fetchChartJSON().then(chart =&gt; {
 console.debug('Plotting chart...')
-window.Plotly.newPlot('chart-893427651', chart.data, chart.layout, {responsive: true});
+window.Plotly.newPlot('chart-736592481', chart.data, chart.layout, {responsive: true});
 });
 }, 500 );
 })();
