@@ -1,4 +1,271 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>David Sinden</title><link>https://djps.github.io/</link><atom:link href="https://djps.github.io/index.xml" rel="self" type="application/rss+xml"/><description>David Sinden</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://djps.github.io/media/logo_hu_57172fd1f977838b.png</url><title>David Sinden</title><link>https://djps.github.io/</link></image><item><title>Languages</title><link>https://djps.github.io/repos/lang/</link><pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate><guid>https://djps.github.io/repos/lang/</guid><description/></item><item><title>CTMS-MAT-13: Numerical Methods</title><link>https://djps.github.io/docs/numericalmethods/intro/intro/</link><pubDate>Sun, 02 Feb 2025 00:00:00 +0000</pubDate><guid>https://djps.github.io/docs/numericalmethods/intro/intro/</guid><description>&lt;p&gt;This site will be the primary source of information and resources for the course.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>David Sinden</title><link>https://djps.github.io/</link><atom:link href="https://djps.github.io/index.xml" rel="self" type="application/rss+xml"/><description>David Sinden</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://djps.github.io/media/logo_hu_57172fd1f977838b.png</url><title>David Sinden</title><link>https://djps.github.io/</link></image><item><title>CO-482-B: Computational Modelling</title><link>https://djps.github.io/docs/computationalmodellingii/intro/intro/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://djps.github.io/docs/computationalmodellingii/intro/intro/</guid><description>&lt;p&gt;This site will be the primary source of information and resources for the course.&lt;/p&gt;
+&lt;!--
+&gt; [!NOTE]+ Note: Lectures
+&gt; Lectures will take place in Conrad Naber Lecture Hall, Reimer Lüst Hall, at Thusrdays from 9:45 for one hour.
+--&gt;
+&lt;!--
+&gt; [!IMPORTANT]+ Note: Exam Dates
+&gt; The exam will be on **Wednesday 27 May** between 16:00-18:00 in ICC-East Wing, ICC-Conference Hall and ICC-Conference Room.
+&gt;
+&gt; The resit exam is scheduled for **Saturday 29 August** between 16:00-18:00 in ICC East Wing.
+--&gt;
+&lt;h2 id="lectures"&gt;Lectures&lt;/h2&gt;
+&lt;p&gt;All information regarding scheduling, as well as a link to this site, will also be found on CampusNet.&lt;/p&gt;
+&lt;p&gt;Course notes can be found
+.&lt;/p&gt;
+&lt;h2 id="official-module-description"&gt;Official Module Description&lt;/h2&gt;
+&lt;p&gt;In this Computational Physics module, several practical numerical solutions for typical problems in physics and the natural sciences in general will be discussed. While, for example, the very nature of physics is the expression of relationships between physical quantities in mathematical terms, an analytic solution of the resulting equations is often not available. Instead, numerical solutions based on computer programs are required to obtain useful results for real-life problems. In the module several numerical techniques are introduced, such as solving ordinary differential equations, partial differential equations, quadrature, random number generation as well as Monte Carlo integration. These important tools in numerical simulations will be applied to a selection of problems including the classical dynamics of particles, chaos theory, electrostatics including the Poisson equation, cellular automata incl. traffic simulations, random walks, solution of the time-dependent Schrödinger equation etc. The module includes numerous examples and exercises for programming codes.&lt;/p&gt;
+&lt;p&gt;A single assessment type cannot sufficiently test all intended learning outcomes. The homework in form of program code incl. documentation evaluates the practical skills to implement algorithms taught in the lectures, whereas the written examination assesses understanding of the numerical algorithms, their background, limitations, and use cases.&lt;/p&gt;
+&lt;h2 id="intended-learning-outcomes"&gt;Intended Learning Outcomes&lt;/h2&gt;
+&lt;p&gt;By the end of the module, students will be able to:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Explain the basic strategies to simulate physical systems;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Apply computer simulations to describe and analyze general problems in physics and related sciences;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Design computer programs for specific problems and validate them;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Utilize basic numerical schemes such as iterative approaches;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Communicate in scientific language using advanced field-specific technical terms.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="knowledge-abilities-or-skills"&gt;Knowledge, Abilities, or Skills&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Basics of scientific programming preferably in Python.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="recommendations-for-preparation"&gt;Recommendations for Preparation&lt;/h2&gt;
+&lt;p&gt;Review the basics of scientific programming in Python as well as the methods from &lt;em&gt;Mathematical Modeling&lt;/em&gt;.&lt;/p&gt;
+&lt;h2 id="usability-and-relationship-to-other-modules"&gt;Usability and Relationship to other Modules&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;This module is part of the core education in MMDA and PHDS.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The first part of the Computational Modelling lecture focuses on examples relevant for the &lt;em&gt;Analytical Mechanics&lt;/em&gt; and &lt;em&gt;Electrodynamics &amp;amp; Relativity&lt;/em&gt; modules, while the second part focuses on examples relevant for the &lt;em&gt;Statistical Physics&lt;/em&gt; and &lt;em&gt;Quantum Mechanics&lt;/em&gt; modules.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;One of three default second year CORE modules for a minor in Physics.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="text-books"&gt;Text Books&lt;/h2&gt;
+&lt;p&gt;There is no primary or required book, but there are many suitable books, such as:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;&lt;em&gt;Introduction to Computer Simulation Methods&lt;/em&gt;&amp;rdquo; - H. Gould, J. Tobochnik, W. Christian (2006) Pearson Education London. ISBN: &lt;span class="font-mono"&gt;978-0805377583&lt;/span&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;&lt;em&gt;Computational Physics: Problem Solving with Computers&lt;/em&gt;&amp;rdquo; - R. H. Landau, M. J. Paez, C. C. Bordeianu (2007) Wiley-VCH Weinheim. ISBN: &lt;span class="font-mono"&gt;978-3527406265&lt;/span&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;!--
+https://www.wgilpin.com/cphy/fast-fourier/
+https://github.com/CambridgeUniversityPress/NumericalMethodsPhysicsWithPython/tree/master/second_edition/codes
+--&gt;
+&lt;h2 id="course-outline"&gt;Course Outline&lt;/h2&gt;
+&lt;p&gt;To appear.&lt;/p&gt;
+&lt;!--
+The following topics will be covered:
+* Taylor series
+* number representations
+* Gaussian elimination
+* LU decomposition
+* Cholesky decomposition
+* iterative methods
+* bisection method
+* Newton's method
+* secant method
+* polynomial interpolation
+* Aitken's algorithm
+* Lagrange interpolation
+* Newton interpolation
+* piecewise interpolation
+* ~~spline interpolation~~
+* ~~B-splines~~
+* least squares approximation
+* difference schemes
+* Richardson extrapolation
+* quadrature rules: the trapezium and Simpson's methods
+* Romberg method
+* time stepping schemes for ordinary differential equations
+* Runge-Kutta schemes
+* finite difference method for partial differential equations
+--&gt;
+&lt;h3 id="itinerary"&gt;Itinerary&lt;/h3&gt;
+&lt;p&gt;To appear.&lt;/p&gt;
+&lt;!--
+Provisionally, the course will run as follows
+```mermaid
+gantt
+dateFormat MM-DD
+axisFormat %e-%b
+todayMarker off
+tickInterval 1week
+weekday wednesday
+title Schedule 2026
+section Errors
+Taylor Series :a1, 02-02, 1.5w
+Number Representations :a1b, 02-09, 1.5w
+section Algebraic Equations
+Linear Equations 1 :a2, 02-18, 2.5w
+Nonlinear Equations :a2b, 03-02, 1.5w
+Linear Equations 2 :a5, 03-10, 2.5w
+section Approximations
+Break :crit, aX, 03-29, 1w
+Interpolation :a3a, 04-05, 2w
+Integration :a3b, 04-19, 2w
+section Solutions
+Ordinary Differential Equations :a6, 04-26, 2.5w
+section Summary
+Summary :active, a7, 05-08, 2w
+click a1 href "https://djps.github.io/docs/numericalmethods/part1/taylor/"
+click a1b href "https://djps.github.io/docs/numericalmethods/part1/number-representations/"
+click a2 href "https://djps.github.io/docs/numericalmethods/part1/linear-equations/#direct-methods/"
+click a2b href "https://djps.github.io/docs/numericalmethods/part1/nonlinear-equations/"
+click a5 href "https://djps.github.io/docs/numericalmethods/part1/linear-equations/#indirect-methods"
+click a3a href "https://djps.github.io/docs/numericalmethods/part2/interpolation/"
+click a3b href "https://djps.github.io/docs/numericalmethods/part2/interpolation/"
+click a4 href "https://djps.github.io/docs/numericalmethods/part2/integration/"
+click a6 href "https://djps.github.io/docs/numericalmethods/part3/odes/"
+```
+--&gt;
+&lt;h3 id="structure"&gt;Structure&lt;/h3&gt;
+&lt;p&gt;To appear.&lt;/p&gt;
+&lt;!--
+The course content has the following structure:
+```markmap
+---
+markmap:
+zoom: false
+pan: false
+---
+- Numerical Methods
+- Errors
+- [Taylor Series](/docs/numericalmethods/part1/taylor/)
+- [Number Representations](docs/numericalmethods24/part1/number-representations/)
+- Algebraic Equations
+- Linear Equations
+- [Direct Methods](/docs/numericalmethods/part1/linear-equations/#direct-methods)
+- Gaussian Elimination
+- Partial Pivoting
+- LU Decomposition
+- Cholesky Decomposition
+- [Iterative Methods](/docs/numericalmethods/part1/linear-equations/#indirect-methods)
+- Jacobi
+- Gauss-Seidel
+- SOR
+- [Nonlinear Equations](/docs/numericalmethods/part1/nonlinear-equations/)
+- Bisection Method
+- Newton Method
+- Secant Method
+- Approximations
+- [Interpolation](/docs/numericalmethods/part2/interpolation/)
+- Polynomial
+- Lagrange
+- Newton
+- ~~B-splines~~
+- [Integration](/docs/numericalmethods/part2/integration/#numerical-integration)
+- Simpson
+- Trapezium
+- Romberg Algorithm
+- Gaussian Quadrature
+- [Solutions](/docs/numericalmethods/part3/odes/)
+- Difference Schemes
+- Ordinary Differential Equations
+- Partial Differential Equations
+```
+--&gt;
+&lt;h2 id="assessment"&gt;Assessment&lt;/h2&gt;
+&lt;!--
+Assessment Type I: Program Code - Weight: 50%
+Assessment Type II: Written Examination - Duration: 120 min. - Weight: 50%
+There will be two short quizzes held, in person, covering the course material. This is as a bonus achievement, so that you can improve this grade by up to 0.66 points.
+The duration of the tests will be 1 hour. Only the highest score will count as a bonus mark. This rule covers short illnesses, excursions, late adding of the course, and similar situations.
+Taking part in the quizzes is voluntary, although highly recommended.
+The bonus marks are only added if the exam is passed, and no more than 100% can be achieved.
+Details of when the quizzes will be held will be announced in lectures and online.
+--&gt;
+&lt;h3 id="examination-type"&gt;Examination Type&lt;/h3&gt;
+&lt;table class="table-fixed"&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;th class="w-1/3"&gt; Examination Type: &lt;/th&gt;
+&lt;td class="w-2/3 text-center" colspan="2"&gt; Module examination &lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th class="w-1/3"&gt; Assessment Type: &lt;/th&gt;
+&lt;td class="w-1/3"&gt; Program Code &lt;/td&gt;
+&lt;td class="w-1/3"&gt; Written examination &lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th class="w-1/3"&gt; Scope: &lt;/th&gt;
+&lt;td class="w-2/3 text-center" colspan="2"&gt; All intended learning outcomes of this module &lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th class="w-1/3"&gt; Duration: &lt;/th&gt;
+&lt;td class="w-1/3"&gt; 120 min &lt;/td&gt;
+&lt;td class="w-1/3"&gt; - &lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th class="w-1/3"&gt;Weight: &lt;/th&gt;
+&lt;td class="w-1/3"&gt; 50% &lt;/td&gt;
+&lt;td class="w-1/3"&gt; 50% &lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Neither the written exam nor the program code require a compulsory pass.&lt;/p&gt;
+&lt;p&gt;The pass mark is 45%.&lt;/p&gt;
+&lt;p&gt;You have three attempts to pass the module. Once you pass the module, no further retakes of the exam are possible. (See
+for more details). The exams in this course are offered twice per year: firstly in May and then a resit in August.&lt;/p&gt;
+&lt;p&gt;No supplementary material can be brought to the exam. A calculator is necessary however. Note that graphical and scientific calculators are permitted.&lt;/p&gt;
+&lt;!--
+| | |
+| ----------------- | --------------------------------------------- | --------------------------------------------- |
+| Examination Type: | Program Code Module examination |
+| Assessment Type: | Written examination |
+| Scope: | All intended learning outcomes of this module |
+| Duration: | 120 min |
+| Weight: | 100% |
+| | |
+Previous exams, as well as sample questions and solutions, can be found [here](/docs/numericalmethods/exam/).
+--&gt;
+&lt;h3 id="assignments"&gt;Assignments&lt;/h3&gt;
+&lt;p&gt;To follow.&lt;/p&gt;
+&lt;!--
+Problem sheets will be assigned approximately every two weeks. Homework assignments are posted on [here](/docs/numericalmethods/assignments/) and on Teams approximately ten days before the due date.
+You are encouraged to discuss homework between each other and in the tutorials online.
+The problems on the exam will be similar to the ones from homework. So, by doing homework you prepare for the exam - maths is not a spectator sport.
+--&gt;
+&lt;h2 id="academic-integrity"&gt;Academic Integrity&lt;/h2&gt;
+&lt;p&gt;All involved parties (lecturers, instructors and students) are expected to abide by the word and spirit of the
+. Violations of the Code should be brought to the attention of the Academic Integrity Committee.&lt;/p&gt;
+&lt;h2 id="artificial-intelligence-use-policy"&gt;Artificial Intelligence Use Policy&lt;/h2&gt;
+&lt;p&gt;This policy covers any generative AI tool, such as ChatGPT, Claude, etc. This includes text, slides, artwork/graphics/video/audio and other products.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;You are discouraged from using AI tools &lt;em&gt;unless&lt;/em&gt; under direct instruction from your instructor to do so. Please contact your instructor if you are unsure or have questions &lt;em&gt;before&lt;/em&gt; using AI for any assignment.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Note that the material generated by these programs may be inaccurate, incomplete, or otherwise problematic. Their use may also stifle your own independent thinking and creativity. Accordingly, reduction in the grade is likely when using AI.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;If any part of this AI policy is confusing or uncertain, please reach out to your instructor for a conversation before submitting your work.&lt;/p&gt;
+&lt;p&gt;In the words of Terence Tao, when asked as to why there is value in a human approach:&lt;/p&gt;
+&lt;blockquote class="border-l-4 border-neutral-300 dark:border-neutral-600 pl-4 italic text-neutral-600 dark:text-neutral-400 my-6"&gt;
+&lt;p&gt;These problems are like distant locations that you would hike to. And in
+the past, you would have to go on a journey. You can lay down trail markers
+that other people could follow, and you could make maps. &lt;br&gt;&lt;/p&gt;
+&lt;p&gt;AI tools are like taking a helicopter to drop you off at the site. You miss all the
+benefits of the journey itself. You just get right to the destination, which
+actually was only just a part of the value of solving these problems.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p class="text-right"&gt;From the article &lt;a href="https://www.theatlantic.com/technology/2026/02/ai-math-terrance-tao/686107/" class="underline font-medium text-[#101828] dark:text-gray-400 group-hover:text-secondary-600 dark:group-hover:text-secondary-400 transition-colors"&gt;"The Edge of Mathematics"&lt;/a&gt;, published in &lt;i&gt;The Atlantic&lt;/i&gt; on February 24, 2026 by Matteo Wong.
+&lt;/p&gt;</description></item><item><title>Languages</title><link>https://djps.github.io/repos/lang/</link><pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate><guid>https://djps.github.io/repos/lang/</guid><description/></item><item><title>CTMS-MAT-13: Numerical Methods</title><link>https://djps.github.io/docs/numericalmethods/intro/intro/</link><pubDate>Sun, 02 Feb 2025 00:00:00 +0000</pubDate><guid>https://djps.github.io/docs/numericalmethods/intro/intro/</guid><description>&lt;p&gt;This site will be the primary source of information and resources for the course.&lt;/p&gt;
 &lt;div class="callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500"
 data-callout="note"
 data-callout-metadata=""&gt;
@@ -681,7 +948,7 @@ $$
 &lt;p&gt;The vector whose every entry is zero is called a zero vector.&lt;/p&gt;
 &lt;p&gt;But note that if $\boldsymbol{v} = \boldsymbol{0} \in \mathbb{R}^2$ and $\boldsymbol{u} = \boldsymbol{0} \in \mathbb{R}^3$, then $\boldsymbol{v} \neq \boldsymbol{u}$, nor can arithmetic operations, such as addition or subtraction be performed.&lt;/p&gt;
 &lt;!--
-&lt;div id="chart-917856234" class="chart"&gt;&lt;/div&gt;
+&lt;div id="chart-642317958" class="chart"&gt;&lt;/div&gt;
 &lt;script&gt;
 async function fetchChartJSON() {
 console.debug('Hugo Blox fetching chart JSON...')
@@ -697,7 +964,7 @@ return;
 clearInterval( a );
 fetchChartJSON().then(chart =&gt; {
 console.debug('Plotting chart...')
-window.Plotly.newPlot('chart-917856234', chart.data, chart.layout, {responsive: true});
+window.Plotly.newPlot('chart-642317958', chart.data, chart.layout, {responsive: true});
 });
 }, 500 );
 })();
