@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CO-482-B: Computational Modelling | David Sinden</title><link>https://djps.github.io/docs/computationalmodellingii/</link><atom:link href="https://djps.github.io/docs/computationalmodellingii/index.xml" rel="self" type="application/rss+xml"/><description>CO-482-B: Computational Modelling</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://djps.github.io/docs/computationalmodellingii/featured.png</url><title>CO-482-B: Computational Modelling</title><link>https://djps.github.io/docs/computationalmodellingii/</link></image><item><title>CO-482-B: Computational Modelling</title><link>https://djps.github.io/docs/computationalmodellingii/intro/intro/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://djps.github.io/docs/computationalmodellingii/intro/intro/</guid><description>&lt;p&gt;This site will be the primary source of information and resources for the course.&lt;/p&gt;
-&lt;!--
-&gt; [!NOTE]+ Note: Lectures
-&gt; Lectures will take place in Conrad Naber Lecture Hall, Reimer Lüst Hall, at Thusrdays from 9:45 for one hour.
---&gt;
-&lt;!--
-&gt; [!IMPORTANT]+ Note: Exam Dates
-&gt; The exam will be on **Wednesday 27 May** between 16:00-18:00 in ICC-East Wing, ICC-Conference Hall and ICC-Conference Room.
-&gt;
-&gt; The resit exam is scheduled for **Saturday 29 August** between 16:00-18:00 in ICC East Wing.
---&gt;
+&lt;div class="callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500"
+data-callout="note"
+data-callout-metadata=""&gt;
+&lt;span class="callout-icon pr-3 pt-1 text-blue-600 dark:text-blue-300"&gt;
+&lt;svg height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8l.8-2.685a4.5 4.5 0 0 1 1.13-1.897zm0 0L19.5 7.125"/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+&lt;div class="callout-content dark:text-neutral-300"&gt;
+&lt;div class="callout-title font-semibold mb-1"&gt;Note&lt;/div&gt;
+&lt;div class="callout-body"&gt;&lt;p&gt;Currently a work in progress.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500"
+data-callout="note"
+data-callout-metadata=""&gt;
+&lt;span class="callout-icon pr-3 pt-1 text-blue-600 dark:text-blue-300"&gt;
+&lt;svg height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"&gt;&lt;path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8l.8-2.685a4.5 4.5 0 0 1 1.13-1.897zm0 0L19.5 7.125"/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+&lt;div class="callout-content dark:text-neutral-300"&gt;
+&lt;div class="callout-title font-semibold mb-1"&gt;Note: Lectures&lt;/div&gt;
+&lt;div class="callout-body"&gt;&lt;p&gt;Lectures will take place at Thursdays from 9:45 for one hour.&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
 &lt;h2 id="lectures"&gt;Lectures&lt;/h2&gt;
 &lt;p&gt;All information regarding scheduling, as well as a link to this site, will also be found on CampusNet.&lt;/p&gt;
 &lt;p&gt;Course notes can be found
@@ -68,61 +80,100 @@ https://www.wgilpin.com/cphy/fast-fourier/
 https://github.com/CambridgeUniversityPress/NumericalMethodsPhysicsWithPython/tree/master/second_edition/codes
 --&gt;
 &lt;h2 id="course-outline"&gt;Course Outline&lt;/h2&gt;
-&lt;p&gt;To appear.&lt;/p&gt;
-&lt;!--
-The following topics will be covered:
-* Taylor series
-* number representations
-* Gaussian elimination
-* LU decomposition
-* Cholesky decomposition
-* iterative methods
-* bisection method
-* Newton's method
-* secant method
-* polynomial interpolation
-* Aitken's algorithm
-* Lagrange interpolation
-* Newton interpolation
-* piecewise interpolation
-* ~~spline interpolation~~
-* ~~B-splines~~
-* least squares approximation
-* difference schemes
-* Richardson extrapolation
-* quadrature rules: the trapezium and Simpson's methods
-* Romberg method
-* time stepping schemes for ordinary differential equations
-* Runge-Kutta schemes
-* finite difference method for partial differential equations
---&gt;
+&lt;p&gt;The following topics will be covered:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Random Processes
+&lt;ul&gt;
+&lt;li&gt;Pseudo-Random Numbers
+&lt;ul&gt;
+&lt;li&gt;Linear Congruential&lt;/li&gt;
+&lt;li&gt;Shift Register&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Sampling Distributions
+&lt;ul&gt;
+&lt;li&gt;Inverse Transform&lt;/li&gt;
+&lt;li&gt;Box–Muller&lt;/li&gt;
+&lt;li&gt;Acceptance–Rejection&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Random Walks
+&lt;ul&gt;
+&lt;li&gt;Scaling Laws&lt;/li&gt;
+&lt;li&gt;Central Limit Theorem&lt;/li&gt;
+&lt;li&gt;First Passage&lt;/li&gt;
+&lt;li&gt;Self-Avoiding Walks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Diffusion Equation
+&lt;ul&gt;
+&lt;li&gt;Explicit Scheme&lt;/li&gt;
+&lt;li&gt;Crank–Nicolson&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Integration and Monte Carlo
+&lt;ul&gt;
+&lt;li&gt;Quadrature&lt;/li&gt;
+&lt;li&gt;Monte Carlo Integration&lt;/li&gt;
+&lt;li&gt;Markov Chains
+&lt;ul&gt;
+&lt;li&gt;Importance Sampling&lt;/li&gt;
+&lt;li&gt;Metropolis Algorithm&lt;/li&gt;
+&lt;li&gt;Ising Model&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Fourier Methods
+&lt;ul&gt;
+&lt;li&gt;Fourier Series&lt;/li&gt;
+&lt;li&gt;Fourier Transform&lt;/li&gt;
+&lt;li&gt;Discrete Transforms
+&lt;ul&gt;
+&lt;li&gt;Discrete Fourier Transform&lt;/li&gt;
+&lt;li&gt;Fast Fourier Transform&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Sampling and Green&amp;rsquo;s Functions&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Quantum Problems
+&lt;ul&gt;
+&lt;li&gt;Bound States&lt;/li&gt;
+&lt;li&gt;Time Evolution Variational Methods&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
 &lt;h3 id="itinerary"&gt;Itinerary&lt;/h3&gt;
-&lt;p&gt;To appear.&lt;/p&gt;
-&lt;!--
-Provisionally, the course will run as follows
-```mermaid
-gantt
+&lt;p&gt;Provisionally, the course will run as follows&lt;/p&gt;
+&lt;div class="mermaid"&gt;gantt
 dateFormat MM-DD
 axisFormat %e-%b
 todayMarker off
 tickInterval 1week
-weekday wednesday
-title Schedule 2026
-section Errors
-Taylor Series :a1, 02-02, 1.5w
-Number Representations :a1b, 02-09, 1.5w
-section Algebraic Equations
-Linear Equations 1 :a2, 02-18, 2.5w
-Nonlinear Equations :a2b, 03-02, 1.5w
-Linear Equations 2 :a5, 03-10, 2.5w
-section Approximations
-Break :crit, aX, 03-29, 1w
-Interpolation :a3a, 04-05, 2w
-Integration :a3b, 04-19, 2w
-section Solutions
-Ordinary Differential Equations :a6, 04-26, 2.5w
-section Summary
-Summary :active, a7, 05-08, 2w
+weekday Monday
+title Schedule 2027
+section Random Processes
+Pseudo-Random Numbers :a1a, 02-01, 1.0w
+Sampling Distributions :a1b, 02-08, 1.0w
+Random Walks and Diffusion :a1c, 02-15, 1.0w
+Sampling Distributions :a1d, 02-22, 1.0w
+Random Walks and Diffusion :a1e, 03-01, 1.0w
+section Integration and Monte Carlo
+Numerical Integration :a2a, 03-08, 1w
+Monte Carlo Integration :a2b, 03-15, 1w
+Break :crit, aX, 03-22, 1w
+Importance Sampling and Ising Model :a2c, 03-29, 1w
+section Fourier Methods
+Fourier Series :a3, 04-05, 1.0w
+Fourier Transform :a3, 04-12, 1.0w
+Discrete and Fast Fourier Transform :a3, 04-19, 1.0w
+Fourier Methods :a3, 04-26, 1.0w
+section Quantum Problems
+Bound States :a4, 05-03, 1w
+TIme Evolution and Variational Methods :a4, 05-10, 1w
 click a1 href "https://djps.github.io/docs/numericalmethods/part1/taylor/"
 click a1b href "https://djps.github.io/docs/numericalmethods/part1/number-representations/"
 click a2 href "https://djps.github.io/docs/numericalmethods/part1/linear-equations/#direct-methods/"
@@ -132,54 +183,51 @@ click a3a href "https://djps.github.io/docs/numericalmethods/part2/interpolation
 click a3b href "https://djps.github.io/docs/numericalmethods/part2/interpolation/"
 click a4 href "https://djps.github.io/docs/numericalmethods/part2/integration/"
 click a6 href "https://djps.github.io/docs/numericalmethods/part3/odes/"
-```
---&gt;
+&lt;/div&gt;
 &lt;h3 id="structure"&gt;Structure&lt;/h3&gt;
-&lt;p&gt;To appear.&lt;/p&gt;
-&lt;!--
-The course content has the following structure:
-```markmap
----
+&lt;p&gt;The course content has the following provisional structure:&lt;/p&gt;
+&lt;div class="markmap" style="height: 500px;"&gt;
+&lt;pre&gt;---
 markmap:
 zoom: false
 pan: false
 ---
-- Numerical Methods
-- Errors
-- [Taylor Series](/docs/numericalmethods/part1/taylor/)
-- [Number Representations](docs/numericalmethods24/part1/number-representations/)
-- Algebraic Equations
-- Linear Equations
-- [Direct Methods](/docs/numericalmethods/part1/linear-equations/#direct-methods)
-- Gaussian Elimination
-- Partial Pivoting
-- LU Decomposition
-- Cholesky Decomposition
-- [Iterative Methods](/docs/numericalmethods/part1/linear-equations/#indirect-methods)
-- Jacobi
-- Gauss-Seidel
-- SOR
-- [Nonlinear Equations](/docs/numericalmethods/part1/nonlinear-equations/)
-- Bisection Method
-- Newton Method
-- Secant Method
-- Approximations
-- [Interpolation](/docs/numericalmethods/part2/interpolation/)
-- Polynomial
-- Lagrange
-- Newton
-- ~~B-splines~~
-- [Integration](/docs/numericalmethods/part2/integration/#numerical-integration)
-- Simpson
-- Trapezium
-- Romberg Algorithm
-- Gaussian Quadrature
-- [Solutions](/docs/numericalmethods/part3/odes/)
-- Difference Schemes
-- Ordinary Differential Equations
-- Partial Differential Equations
-```
---&gt;
+- Computational Modelling II
+- Random Processes
+- Pseudo-Random Numbers
+- Linear Congruential
+- Shift Register
+- Sampling Distributions
+- Inverse Transform
+- Box–Muller
+- Acceptance–Rejection
+- Random Walks
+- Scaling Laws
+- Central Limit Theorem
+- First Passage
+- Self-Avoiding Walks
+- Diffusion Equation
+- Explicit Scheme
+- Crank–Nicolson
+- Integration and Monte Carlo
+- Quadrature
+- Monte Carlo Integration
+- Markov Chains
+- Importance Sampling
+- Metropolis Algorithm
+- Ising Model
+- Fourier Methods
+- Fourier Series
+- Fourier Transform
+- Discrete Transforms
+- Discrete Fourier Transform
+- Fast Fourier Transform
+- Sampling and Green's Functions
+- Quantum Problems
+- Bound States
+- Time Evolution
+- Variational Methods&lt;/pre&gt;
+&lt;/div&gt;
 &lt;h2 id="assessment"&gt;Assessment&lt;/h2&gt;
 &lt;!--
 Assessment Type I: Program Code - Weight: 50%
@@ -232,12 +280,12 @@ for more details). The exams in this course are offered twice per year: firstly 
 | Duration: | 120 min |
 | Weight: | 100% |
 | | |
-Previous exams, as well as sample questions and solutions, can be found [here](/docs/numericalmethods/exam/).
+Previous exams, as well as sample questions and solutions, can be found [here](/docs/computationalmodellingii/exam/).
 --&gt;
 &lt;h3 id="assignments"&gt;Assignments&lt;/h3&gt;
 &lt;p&gt;To follow.&lt;/p&gt;
 &lt;!--
-Problem sheets will be assigned approximately every two weeks. Homework assignments are posted on [here](/docs/numericalmethods/assignments/) and on Teams approximately ten days before the due date.
+Problem sheets will be assigned approximately every two weeks. Homework assignments are posted on [here](/docs/computationalmodellingii/assignments/) and on Teams approximately ten days before the due date.
 You are encouraged to discuss homework between each other and in the tutorials online.
 The problems on the exam will be similar to the ones from homework. So, by doing homework you prepare for the exam - maths is not a spectator sport.
 --&gt;
