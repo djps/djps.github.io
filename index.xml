@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>David Sinden</title><link>https://djps.github.io/</link><atom:link href="https://djps.github.io/index.xml" rel="self" type="application/rss+xml"/><description>David Sinden</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://djps.github.io/media/logo_hu_57172fd1f977838b.png</url><title>David Sinden</title><link>https://djps.github.io/</link></image><item><title>CO-482-B: Computational Modelling</title><link>https://djps.github.io/docs/computationalmodellingii/intro/intro/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://djps.github.io/docs/computationalmodellingii/intro/intro/</guid><description>&lt;p&gt;This site will be the primary source of information and resources for the course.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>David Sinden</title><link>https://djps.github.io/</link><atom:link href="https://djps.github.io/index.xml" rel="self" type="application/rss+xml"/><description>David Sinden</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://djps.github.io/media/logo_hu_45751fc33ee23149.png</url><title>David Sinden</title><link>https://djps.github.io/</link></image><item><title>CO-482-B: Computational Modelling</title><link>https://djps.github.io/docs/computationalmodellingii/intro/intro/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://djps.github.io/docs/computationalmodellingii/intro/intro/</guid><description>&lt;p&gt;This site will be the primary source of information and resources for the course.&lt;/p&gt;
 &lt;div class="callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500"
 data-callout="note"
 data-callout-metadata=""&gt;
@@ -283,7 +283,10 @@ for more details). The exams in this course are offered twice per year: firstly 
 Previous exams, as well as sample questions and solutions, can be found [here](/docs/computationalmodellingii/exam/).
 --&gt;
 &lt;h3 id="assignments"&gt;Assignments&lt;/h3&gt;
-&lt;p&gt;To follow.&lt;/p&gt;
+&lt;p&gt;There will be five equally weighted assignments, released approximately every two weeks. Homework assignments are posted on
+and on Teams/Moodle approximately ten days before the due date.&lt;/p&gt;
+&lt;p&gt;Solutions will be both code and documents.&lt;/p&gt;
+&lt;p&gt;You are encouraged to discuss homework between each other and in the tutorials online, but submitted work must be your own.&lt;/p&gt;
 &lt;!--
 Problem sheets will be assigned approximately every two weeks. Homework assignments are posted on [here](/docs/computationalmodellingii/assignments/) and on Teams approximately ten days before the due date.
 You are encouraged to discuss homework between each other and in the tutorials online.
@@ -996,7 +999,7 @@ $$
 &lt;p&gt;The vector whose every entry is zero is called a zero vector.&lt;/p&gt;
 &lt;p&gt;But note that if $\boldsymbol{v} = \boldsymbol{0} \in \mathbb{R}^2$ and $\boldsymbol{u} = \boldsymbol{0} \in \mathbb{R}^3$, then $\boldsymbol{v} \neq \boldsymbol{u}$, nor can arithmetic operations, such as addition or subtraction be performed.&lt;/p&gt;
 &lt;!--
-&lt;div id="chart-231976485" class="chart"&gt;&lt;/div&gt;
+&lt;div id="chart-586931274" class="chart"&gt;&lt;/div&gt;
 &lt;script&gt;
 async function fetchChartJSON() {
 console.debug('Hugo Blox fetching chart JSON...')
@@ -1012,7 +1015,7 @@ return;
 clearInterval( a );
 fetchChartJSON().then(chart =&gt; {
 console.debug('Plotting chart...')
-window.Plotly.newPlot('chart-231976485', chart.data, chart.layout, {responsive: true});
+window.Plotly.newPlot('chart-586931274', chart.data, chart.layout, {responsive: true});
 });
 }, 500 );
 })();
